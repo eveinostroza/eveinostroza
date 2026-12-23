@@ -31,4 +31,4 @@ Web application built as a team using a multi-layered architecture (**Frontend, 
 
 ## 📫 Contact
 
-* **LinkedIn:** [linkedin.com/in/your-username](www.linkedin.com/in/eveinostroza)
+- **LinkedIn:** [linkedin.com/in/eveinostroza](https://www.linkedin.com/in/eveinostroza)
