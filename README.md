@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Evelyn Inostroza 👋
 
-<!--
-**eveinostroza/eveinostroza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems Engineering** student currently focused on web development and collaborative academic projects.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies I've Worked With
+
+* **Languages:** TypeScript, JavaScript, HTML, CSS
+* **Backend & Databases:** Node.js, NestJS, PostgreSQL (Supabase)
+* **Tools:** Git, GitHub
+
+---
+
+## 🚀 Featured Project
+
+### Institutional Management System *(University Group Project — Private Repository)*
+Web application built as a team using a multi-layered architecture (**Frontend, BFF, and Core**), designed to manage events, inventory, and scholarship hours.
+
+* **My contribution:** Collaborative feature development across all three layers of the system (Frontend, BFF, and Core), working with Git and GitHub.
+* **Project stack:** `TypeScript` · `NestJS` · `PostgreSQL` · `Supabase` · `Git`
+
+---
+
+## 🌐 Languages
+
+* **Spanish:** Native
+* **English:** B2 (Upper Intermediate)
+
+---
+
+## 📫 Contact
+
+* **LinkedIn:** [linkedin.com/in/your-username](www.linkedin.com/in/eveinostroza)
